@@ -21,4 +21,4 @@ Projects
 
 Contact
 
-- GitHub: "@your-username" (https://github.com/your-username)
+- GitHub: "pariabarani" (pariabarani0@gmail.com)
