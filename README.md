@@ -21,4 +21,4 @@ Projects
 
 Contact
 
-- GitHub: "pariabarani" (pariabarani0@gmail.com)
+- GitHub: "pariabarani" (https://github.com/pariabaraniweb/pariabaraniweb)
