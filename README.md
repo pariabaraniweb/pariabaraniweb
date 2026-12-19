@@ -9,6 +9,7 @@ Skills & Technologies
 
 - HTML5
 - CSS3
+- Bootstrap 5
 
 Currently Learning
 
